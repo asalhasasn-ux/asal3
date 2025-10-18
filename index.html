@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Palestinian Coffee Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+  <nav>
+    <div class="nav_logo">
+      <img src="images/coffee_logo.png" alt="Logo">
+      <div>
+        <h2>Palestinian Coffee Shop</h2>
+        <p class="cafe_location">Palestine 🇵🇸</p>
+      </div>
+    </div>
+    <div class="nav_links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#feedback">Feedback</a>
+    </div>
+  </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero_section" id="home">
+  <div class="hero_container">
+    <div class="text_section">
+      <h2>Fuel Your Passion</h2>
+      <h3>Discover the Magic in Every Cup</h3>
+      <p>Welcome to our coffee paradise, where every bean tells a story and every cup sparks joy.</p>
+      <div class="hero_section_button">
+        <button class="button">Order Online</button>
+        <button class="button">Book A Table</button>
+      </div>
+    </div>
+    <div class="cup_image">
+      <img src="images/coffee_cup.png" alt="Coffee Cup">
+    </div>
+  </div>
+</section>
+
+<!-- About Section -->
+<section class="about_us" id="about">
+  <div class="section_container">
+    <div class="text_section">
+      <h2>About Us</h2>
+      <p>We are passionate about coffee and bringing you the best flavors from Palestine. Every cup is crafted with love and care.</p>
+    </div>
+    <div class="image_section">
+      <img src="images/about_coffee.png" alt="About Coffee">
+    </div>
+  </div>
+</section>
+
+<!-- Services Section -->
+<section class="services" id="services">
+  <div class="section_container">
+    <div class="services_items">
+      <img src="images/hot_beverages.png" alt="Hot Beverages">
+      <h3>Hot Beverages</h3>
+      <p>Enjoy freshly brewed coffee, tea, and more to warm your day.</p>
+    </div>
+    <div class="services_items">
+      <img src="images/cold_beverages.png" alt="Cold Beverages">
+      <h3>Cold Beverages</h3>
+      <p>Refreshing iced drinks perfect for any time of the day.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery Section -->
+<section class="gallery" id="gallery">
+  <div class="gallery_container">
+    <div class="gallery_items"><img src="images/gallery_1.png" alt="Gallery Image"></div>
+    <div class="gallery_items"><img src="images/gallery_2.png" alt="Gallery Image"></div>
+    <div class="gallery_items"><img src="images/gallery_3.png" alt="Gallery Image"></div>
+    <div class="gallery_items"><img src="images/gallery_4.png" alt="Gallery Image"></div>
+    <div class="gallery_items"><img src="images/gallery_5.png" alt="Gallery Image"></div>
+    <div class="gallery_items"><img src="images/gallery_6.png" alt="Gallery Image"></div>
+    <div class="gallery_items"><img src="images/gallery_7.png" alt="Gallery Image"></div>
+    <div class="gallery_items"><img src="images/gallery_8.png" alt="Gallery Image"></div>
+  </div>
+</section>
+
+<!-- Feedback Section -->
+<section id="feedback">
+  <h2>Rate Our Contact Experience</h2>
+  <p>We’d love to know how your experience with our contact/support was!</p>
+
+  <form id="feedback-form">
+    <div class="form_group">
+      <label for="name">Name:</label>
+      <input type="text" id="name" placeholder="Your Name" required>
+    </div>
+
+    <div class="form_group">
+      <label for="contact">Contact (Email or Phone):</label>
+      <input type="text" id="contact" placeholder="Your Email or Phone" required>
+    </div>
+
+    <div class="form_group">
+      <label for="comment">Feedback:</label>
+      <textarea id="comment" rows="4" placeholder="Your Feedback" required></textarea>
+    </div>
+
+    <div class="form_group">
+      <label for="rating">Rating:</label>
+      <select id="rating" required>
+        <option value="">Select Rating</option>
+        <option value="5">⭐⭐⭐⭐⭐ Excellent</option>
+        <option value="4">⭐⭐⭐⭐ Very Good</option>
+        <option value="3">⭐⭐⭐ Good</option>
+        <option value="2">⭐⭐ Fair</option>
+        <option value="1">⭐ Poor</option>
+      </select>
+    </div>
+
+    <button type="submit">Submit Feedback</button>
+  </form>
+
+  <div id="thankyou" style="display:none; margin-top:15px; color:green;">
+    Thank you for your feedback!
+  </div>
+</section>
+
+<script>
+const form = document.getElementById('feedback-form');
+const thankyou = document.getElementById('thankyou');
+
+form.addEventListener('submit', function(e) {
+  e.preventDefault();
+  thankyou.style.display = 'block';
+  form.reset();
+});
+</script>
+
+</body>
+</html>
